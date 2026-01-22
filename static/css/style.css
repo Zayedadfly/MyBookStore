@@ -1,0 +1,17 @@
+:root{
+  --accent: #2b6cb0;
+  --muted: #6b7280;
+  --bg: #f8fafc;
+}
+body{
+  background: linear-gradient(180deg, #ffffff 0%, #f7fbff 100%);
+  color: #0f172a;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+.navbar-brand{ color: var(--accent) !important; letter-spacing: 0.4px; }
+.card { border-radius: 12px; transition: transform .18s ease, box-shadow .18s ease; }
+.card:hover{ transform: translateY(-6px); box-shadow: 0 10px 30px rgba(15,23,42,0.08); }
+.btn-primary{ background-color: var(--accent); border-color: var(--accent); border-radius: 10px; }
+.lead { color: var(--muted); }
+.table td, .table th { vertical-align: middle; }
+.footer { background: #fff; border-top: 1px solid #eef2f7; }
